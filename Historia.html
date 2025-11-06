@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./assets/logo.png">
+    <link rel="stylesheet" href="./style.css">
+    <title>Historia - Proyecto Final</title>
+</head>
+<body onscroll="navChange()">
+
+    <!-- NAV -->
+    <nav>
+        <a href="/">
+            <svg width="200" height="90">
+                <rect x="45" y="5" width="80" height="50" class="mon1" fill="#767a81de" stroke="#2F3645" stroke-width="2"></rect>
+                <rect x="50" y="10" width="70" height="40" class="mon2" fill="#000000" stroke="#2F3645" stroke-width="2"></rect>
+                <rect x="75" y="55" width="20" height="10" class="mon1" fill="#767a81de" stroke="#2F3645" stroke-width="2"></rect>
+                <polygon points="50 70,120 70 ,130 80,40 80" fill="#767a81de" stroke="#2F3645" stroke-width="2" class="mon1"></polygon>
+                <polygon points="55 72,115 72,122 78,48 78" fill="#000000" class="mon2" stroke="#2F3645"></polygon>
+                <line x1="55" y1="19" x2="100" y2="19" stroke="transparent" stroke-width="3" class="cod"></line>
+                <line x1="55" y1="24" x2="100" y2="24" stroke="transparent" stroke-width="3" class="cod"></line>
+                <line x1="55" y1="29" x2="70" y2="29" stroke="transparent" stroke-width="3" class="cod"></line>
+                <line x1="55" y1="33" x2="115" y2="33" stroke="transparent" stroke-width="3" class="cod"></line>
+                <line x1="55" y1="38" x2="115" y2="38" stroke="transparent" stroke-width="3" class="cod"></line>
+            </svg>
+        </a>
+        <ul class="menu">
+            <li class="item-menu"><a class="item-link" href="Historia.html">HISTORIA</a></li>
+            <li class="item-menu"><a class="item-link" href="juego.html">JUGUEMOS</a></li>
+        </ul>
+    </nav>
+
+    <!-- HEADER -->
+    <header id="header-2">
+        <h1 class="titulo-blanco fondo-azul">HISTORIA DE LA PROGRAMACION</h1> 
+    </header>
+
+    <!-- MAIN -->
+    <main class="cont-historia">
+        <div class="card-hist" id="cardHist1">
+            <img src="./assets/1-800x534.jpg" alt="">
+            <div class="card-text-section">
+                <h2 class="card-title">El principio de la historia de la programación</h2>             
+                <p class="text-hist">
+                    El primer lenguaje de programación fue un algoritmo creado por Ada Lovelace en 1883.<br>
+                    Ada Lovelace creó este algoritmo para el motor analítico de Charles Babbage.<br>
+                    El propósito de este algoritmo era calcular los números de Bernoulli.<br>
+                    En 1936, por primera vez, los códigos informáticos fueron especializados por Alonzo Church y Alan Turing.<br>
+                    Church expresó el cálculo lambda de forma formulativa.
+                </p>
+            </div>
+        </div>           
+
+        <div class="card-hist" id="cardHist2">
+            <div class="card-text-section">
+                <h2 class="dark card-title">Lenguaje de ensamblaje</h2>
+                <p class="text-hist">
+                    Los primeros ordenadores modernos (alimentados eléctricamente) fueron creados en los años 40.<br>
+                    Estas computadoras estaban limitadas en velocidad y capacidad de memoria.<br>
+                    Debido a estas limitaciones, los programadores se vieron obligados a escribir manualmente programas en lenguaje ensamblador.<br>
+                    Siendo un lenguaje de programación de bajo nivel, era una tarea difícil programarlo manualmente.<br>
+                    Los programadores se dieron cuenta entonces de la necesidad de lenguajes de alto nivel para disminuir el esfuerzo requerido para escribir los programas manualmente.
+                </p>  
+            </div>
+            <img src="./assets/nerdpol-ken-den.webp" alt="">
+        </div>   
+
+        <div class="card-hist" id="cardHist3">
+            <img src="./assets/img-historia.jpg" alt="">
+            <div class="card-text-section">
+                <h2 class="card-title">Los primeros lenguajes de programación</h2>
+                <div style="width: 90%;">
+                    <p style="color: #2F3645;">
+                        FORmulaTRANslation es el lenguaje de programación más antiguo y que continúa en uso. Creada por John Backus en 1957, esta herramienta fue desarrollada para la computación científica de alto nivel, matemáticas y estadísticas.<br>
+                        A día de hoy, este lenguaje se sigue usando en la industria automovilística, aeroespacial, gubernamental y la investigación.
+                    </p>
+                    <p style="color: #2F3645;">
+                        En 1959 se desarrolló Cobol, utilizado en la mayoría de los sistemas de transacciones de negocio. Creado por Grace Murray Hopper, muestra un lenguaje uniforme para transacciones empresariales.
+                    </p>
+                    <p style="color: #2F3645;">
+                        En 1964 se creó Basic, diseñado como lenguaje simplificado para quienes no tenían fuertes conocimientos técnicos.
+                    </p>
+                    <p style="color: #2F3645;">
+                        Entre 1969 y 1973 se crea <strong>C</strong>, a manos de Dennis Ritchie para los laboratorios Bell Telephone. Luego Bjarne Stroustrup lo modifica al C++.
+                    </p>
+                </div>    
+            </div>
+        </div>   
+    </main>
+
+    <!-- VIDEO -->
+    <article class="contenedorVideo">
+        <h2>Hablemos un poquito más...</h2>
+        <section class="container">
+            <video width="100%" poster="./assets/img-video.jpg" id="videoHist">
+                <source src="./assets/historia-Comp.mp4" type="video/mp4">      
+                <source src="./assets/historia-Comp.ogv" type="video/ogv">
+            </video>
+            <div class="barra">
+                <div class="botonera">
+                    <button id="play" class="botonesVideo"><img src="./assets/play.svg" alt="Inicio del Video"></button>
+                    <button id="pause" class="botonesVideo"><img src="./assets/pausa.svg" alt="Pausa del Video"></button>                
+                </div>
+                <p id="showTime">Duración video 04:41</p>
+            </div>
+        </section>
+    </article>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-left">
+            <img class="logo" src="./assets/logo.png" alt="logo ">
+            <h3 class="titulo-blanco titulo-foot">PROGRAMACION <br> E <br> HISTORIA </h3>
+        </div>
+    </footer>
+
+    <script src="./script-historia.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego - Rompecabezas</title>
+    <link rel="icon" href="assets/logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="body-day">
+
+ 
+    <nav>
+        <a href="index.html">
+            <img src="assets/logo.png" alt="logo" class="logo-nav">
+        </a>
+        <ul class="menu">
+            <li class="item-menu"><a class="item-link" href="index.html">Inicio</a></li>
+            <li class="item-menu"><a class="item-link" href="Historia.html"></a>Historia</li>
+        </ul>
+    </nav>
+
+   
+    <header>
+        <h1 class="titulo-blanco">JUGUEMOS UN POCO</h1>
+        <p class="subtitulo">Arma el rompecabezas con las 3 imágenes</p>
+    </header>
+
+    <main class="cont-juego">
+        <section class="juego">
+            <div class="objetivo">
+                <div class="caja-soltar" id="soltar1" data-pos="1"></div>
+                <div class="caja-soltar" id="soltar2" data-pos="2"></div>
+                <div class="caja-soltar" id="soltar3" data-pos="3"></div>
+            </div>
+            <div class="rompecabezas" id="rompecabezas">
+                <img class="pieza" id="pieza1" src="assets/rompe1.png" draggable="true" alt="pieza1" data-pos="1">
+                <img class="pieza" id="pieza2" src="assets/rompe2.png" draggable="true" alt="pieza2" data-pos="2">
+                <img class="pieza" id="pieza3" src="assets/rompe3.png" draggable="true" alt="pieza3" data-pos="3">
+            </div>
+        </section>
+
+        <button class="boton-ver" onclick="reinicio()">Reiniciar</button>
+        <p id="mensaje" class="mensaje"></p>
+    </main>
+
+    <script src="script-juego.js"></script>
+</body>
+</html>
